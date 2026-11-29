@@ -259,7 +259,8 @@ and its accepted terms). `analyze` re-trains the image model per arm and runs th
 ---
 
 ## `src/make_paper_figures.py`  (Figure 1 + supplement)
-**What:** Draws Figure 1 (pipeline), Figure S1 (cohort flow from 1,082 to 1,033 patients — every count computed
+**What:** Draws Figure 1 (pipeline), Figure 15 (the image risk's hazard ratio beyond staging across every check, read
+from the result files by name), Figure S1 (cohort flow from 1,082 to 1,033 patients — every count computed
 from the data), Table S1 (all model/analysis settings) and Table S2 (every sensitivity result, read from the
 result files by name). Tables are saved as figures and as Markdown in `results/supplement/`.
 **Run:** `python src/make_paper_figures.py` (seconds)

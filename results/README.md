@@ -34,6 +34,7 @@ Check them all with `shasum -a 256 -c reproducibility/results_checksums.sha256` 
 | `fig6_attention_heatmaps.png`, `fig6b_…explained.png` | where the image model looks (4 examples; journal and presentation versions) |
 | `fullcohort/fig7–fig10` | calibration, 244 vs 1,033, decision curves, subgroups |
 | `fullcohort/fig11–fig14` | attention by tissue cluster, cluster examples, cluster-2 sub-clusters, gene SHAP |
+| `fullcohort/fig15` | the main finding in one picture: image-risk hazard ratio beyond age + stage + T + N in every check |
 | `figS1–figS3` | supplement: cohort flow, Table S1 settings, Table S2 sensitivity analyses |
 | `metabric_km_by_subtype.png`, `stageA_cindex.png`, `external_validation.png`, `boost_genes.png`, `stageB_breakhis_roc.png` | early stages (June–July) |
 

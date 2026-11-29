@@ -965,3 +965,7 @@ Genes do carry some information beyond images on random folds (LRT p = 0.006), n
   power loss); paused at the researcher's request. Re-running resumes from patient 60.
 
 **Still to do:** user's Hugging Face login + Prov-GigaPath terms → `gigapath` → `analyze` → results here.
+- 2026-11-29: the run had stopped at 155 of 1,026 (the nightly cleanup closes `caffeinate` jobs); resumed. 9 slides
+  that failed to download in run 1 are retried automatically. All 155 finished patients passed the native-tile check.
+- 2026-11-29: Figure 15 added (`make_paper_figures.py`): the image risk's hazard ratio beyond staging in every check
+  (Table S2 rows as a forest plot). The A4 size-adjusted test now also saves its 95% CI (1.40 [1.20, 1.62]).

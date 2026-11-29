@@ -311,8 +311,9 @@ def a4(df):
         m0 = CoxPHFitter().fit(base, "time", "event")
         m1 = CoxPHFitter().fit(base.assign(image=z(sub.loc[m, "img_random"]).to_numpy()), "time", "event")
         lr = 2 * (m1.log_likelihood_ - m0.log_likelihood_)
+        lo, hi = np.exp(m1.confidence_intervals_.loc["image"].to_numpy())
         out = pd.DataFrame([{"analysis": "+ image vs clinical + log(size)", "LR_chi2": round(lr, 2), "p_LRT": float(chi2.sf(lr, 1)),
-                             "HR_per_SD": round(float(m1.hazard_ratios_["image"]), 2)}])
+                             "HR_per_SD": round(float(m1.hazard_ratios_["image"]), 2), "HR_lo": round(lo, 2), "HR_hi": round(hi, 2)}])
         save(out, "a4_lrt_size_adjusted.csv")
     else:
         print("Size CI includes 0.5 -> slide size does not predict survival here; no adjusted re-test needed.")

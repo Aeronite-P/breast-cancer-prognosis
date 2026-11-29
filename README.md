@@ -93,6 +93,8 @@ Pretrained models: **Phikon** (Owkin; tile features) and, for Amendment E, **Pro
 | … cancer-specific death (Amendment D) | 1.52 [1.24, 1.85] | 8.0 × 10⁻⁵ |
 | … only the 789 patients not used to design the methods (frozen model, 23 deaths) | 1.33 [0.86, 2.05] | 0.20 |
 
+![Image hazard ratio across every check](results/figures/fullcohort/fig15_image_hr_across_checks.png)
+
 All sensitivity analyses: [Table S2](results/supplement/table_s2_sensitivity.md).
 
 | Calibration (3 and 5 years) | Decision curves |

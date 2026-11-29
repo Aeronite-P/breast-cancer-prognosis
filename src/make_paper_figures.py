@@ -294,6 +294,76 @@ def tableS2():
                 "clinical alone (paired bootstrap).\n\n" + md_table(rows, cols))
 
 
+def fig_beyond_staging():
+    """The main finding in one picture: the image risk's HR beyond age + stage + T + N, in every check."""
+    R = lambda *p: pd.read_csv(os.path.join(FULL, *p))
+    pick = lambda df, col, key: df.set_index(col).loc[key]
+    a1, b3 = R("added_value", "a1_lrt.csv"), R("tissue", "b3_primary_tests.csv")
+    hc = lambda f: R("healthcheck", f)
+    row = lambda r, hr="HR_per_SD": (float(r[hr]), float(r.HR_lo), float(r.HR_hi), float(r.p_LRT))
+    groups = [
+        ("Pre-registered primary test", [
+            ("Image risk beyond age + stage + T + N", row(a1.iloc[0]))]),
+        ("Shortcut checks", [
+            ("Image model tested on unseen hospitals", row(a1.iloc[2])),
+            ("+ slide file size", row(R("added_value", "a4_lrt_size_adjusted.csv").iloc[0])),
+            ("+ tissue composition (8 tissue types)", row(b3[b3.test.str.contains("(k=8)  [PRIMARY]", regex=False)].iloc[0], "HR_image_per_SD")),
+            ("+ tissue composition (12 tissue types)", row(b3[b3.test.str.contains("(k=12)", regex=False)].iloc[0], "HR_image_per_SD")),
+            ("+ PAM50 subtype", row(pick(hc("d3_pam50_adjusted.csv"), "analysis", "+ image vs clinical + PAM50 subtype [D3]"))),
+            ("+ scanner magnification", row(pick(hc("d5_magnification_adjusted.csv"), "analysis", "+ image vs clinical + scan magnification [D5]"))),
+            ("Image model on 100 tiles per patient", row(R("followups", "c2a_fewer_tiles.csv").iloc[1])),
+            ("Non-tissue tiles removed", row(R("followups", "c1_filtered_result.csv").iloc[0])),
+            ("Blank-slide patient removed", row(R("followups", "c2c_without_flagged.csv").iloc[0]))]),
+        ("Other endpoints", [
+            ("Progression-free interval", row(pick(hc("d1_other_endpoints.csv"), "endpoint", "progression-free interval [D1 PRIMARY]"))),
+            ("Disease-specific survival", row(pick(hc("d1_other_endpoints.csv"), "endpoint", "disease-specific survival")))]),
+        ("Fresh patients only (789 not used in design)", [
+            ("Frozen model, overall survival (23 deaths)", row(pick(hc("d2_new_patients_only.csv"), "analysis", "frozen image risk (trained on the 244), overall survival"))),
+            ("Frozen model, progression (58 events)", row(pick(hc("d2_new_patients_only.csv"), "analysis", "frozen image risk (trained on the 244), progression-free interval")))]),
+    ]
+    ys, y, lab, est = [], 0, [], []
+    for g, items in groups:
+        lab.append((y, g, True)); y += 1
+        for name, v in items:
+            ys.append(y); lab.append((y, name, False)); est.append(v); y += 1
+        y += 0.4
+    fig, ax = plt.subplots(figsize=(10.5, 0.36 * y + 1.4))
+    ax.axvline(1, color=mf.REF, lw=1, zorder=1)
+    for yy, (hr, lo, hi, p) in zip(ys, est):
+        primary = yy == ys[0]
+        ax.plot([lo, hi], [yy, yy], color=mf.BLUE, lw=2, solid_capstyle="round", zorder=2)
+        ax.plot(hr, yy, "o", color=mf.BLUE, ms=9 if primary else 7, mec=mf.SURFACE, mew=1.5, zorder=3)
+        ptxt = "p < 0.001" if p < 0.001 else f"p = {p:.3f}" if p < 0.01 else f"p = {p:.2f}"
+        ax.text(1.02, yy, f"{hr:.2f} [{lo:.2f}, {hi:.2f}]    {ptxt}",
+                transform=ax.get_yaxis_transform(), va="center", fontsize=8.8, color=mf.TEXT,
+                fontweight="bold" if primary else "normal")
+    for yy, name, header in lab:
+        ax.text(-0.02, yy, name, transform=ax.get_yaxis_transform(), ha="right", va="center",
+                fontsize=9.2 if header else 8.8, color=mf.TEXT if header else mf.TEXT2,
+                fontweight="bold" if header else "normal")
+    ax.set_xscale("log")
+    ax.set_xlim(0.75, 2.2)
+    ax.set_xticks([0.8, 1, 1.25, 1.5, 2])
+    ax.set_xticklabels(["0.8", "1", "1.25", "1.5", "2"])
+    ax.set_ylim(y - 0.2, -0.8)
+    ax.set_yticks([])
+    for s in ("top", "right", "left"):
+        ax.spines[s].set_visible(False)
+    ax.spines["bottom"].set_color(mf.REF)
+    ax.tick_params(colors=mf.TEXT2, labelsize=9)
+    ax.set_xlabel("Hazard ratio per 1 SD of image risk (log scale)  ·  right of 1 = higher risk of death", color=mf.TEXT2, fontsize=9)
+    ax.text(1.02, -0.8, "HR [95% CI]          p", transform=ax.get_yaxis_transform(), fontsize=8.8, color=mf.TEXT2, va="center")
+    fig.suptitle("The slide-image score predicts survival beyond staging in every check except fresh patients",
+                 x=0.02, y=0.99, ha="left", fontsize=11.5, fontweight="bold", color=mf.TEXT)
+    fig.text(0.02, 0.944, "TCGA-BRCA, n = 1,033 (146 deaths). Every model includes age, AJCC stage, T and N; "
+             "each row changes one thing. Lines = 95% confidence intervals.", fontsize=8.8, color=mf.TEXT2)
+    fig.subplots_adjust(left=0.33, right=0.75, top=0.9, bottom=0.08)
+    out = os.path.join(FIG, "fullcohort", "fig15_image_hr_across_checks.png")
+    fig.savefig(out, dpi=300)
+    plt.close(fig)
+    return out
+
+
 if __name__ == "__main__":
     warnings.simplefilter("ignore")
     os.makedirs(SUPP, exist_ok=True)
@@ -301,4 +371,5 @@ if __name__ == "__main__":
     print(figS1())
     tableS1()
     tableS2()
-    print("done -> results/figures/fig1_pipeline.png, figS1–S3; results/supplement/")
+    print(fig_beyond_staging())
+    print("done -> results/figures/fig1_pipeline.png, figS1–S3, fullcohort/fig15; results/supplement/")

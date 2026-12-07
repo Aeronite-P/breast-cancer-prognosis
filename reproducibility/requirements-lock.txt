@@ -9,7 +9,7 @@ ecos==2.0.14
 filelock==3.19.1
 fonttools==4.60.2
 formulaic==1.2.2
-fsspec==2025.10.0
+fsspec==2026.6.0
 hf-xet==1.5.1
 huggingface_hub==0.36.2
 idna==3.18

@@ -945,7 +945,7 @@ Genes do carry some information beyond images on random folds (LRT p = 0.006), n
 
 ---
 
-## Entry 18 — 2026-10-25 · Amendment E started: a foundation model not trained on TCGA, and true-20× tiles (IN PROGRESS)
+## Entry 18 — 2026-10-25 → 2026-12-06 · Amendment E: a foundation model not trained on TCGA, and true-20× tiles (results 2026-12-06)
 
 **What was done**
 - Amendment E (PREREGISTRATION §16) written before running: re-download the 1,026 patients with a known
@@ -967,5 +967,41 @@ Genes do carry some information beyond images on random folds (LRT p = 0.006), n
 **Still to do:** user's Hugging Face login + Prov-GigaPath terms → `gigapath` → `analyze` → results here.
 - 2026-11-29: the run had stopped at 155 of 1,026 (the nightly cleanup closes `caffeinate` jobs); resumed. 9 slides
   that failed to download in run 1 are retried automatically. All 155 finished patients passed the native-tile check.
+- 2026-12-02: run 3 had stopped on Dec 1 00:07 at 503 of 1,026 (no finish line, no crash report; cause unknown).
+  Download speed checked: the line gives ~290 Mbps and one GDC connection 12-16 MB/s, but ~1 in 5 GDC
+  connections stalls at 0-72 B/s, which the 300 s read timeout never caught, so run 3 averaged ~0.27 MB/s per
+  connection. `_download` (stage_c_pathology.py) now drops a connection that sends < 1 MB in 30 s and resumes it,
+  and only tries that add no bytes count toward the 8-try limit (TCGA-AR-A0TS had failed at 1.7 GB under the old
+  rule). Tested against a fake server that trickles, drops every 2 MB, and never answers. Workers 12 -> 8.
+  Run 4 started 18:26 (`data/logs/stage_q_tiles.run4.log`): 523 to go, ~44 MB/s (was ~3.4 MB/s). No change to
+  which tiles are cut or how they are featurized.
 - 2026-11-29: Figure 15 added (`make_paper_figures.py`): the image risk's hazard ratio beyond staging in every check
   (Table S2 rows as a forest plot). The A4 size-adjusted test now also saves its 95% CI (1.40 [1.20, 1.62]).
+- Correction to the 2026-11-29 line above: the slides that had failed were 21 (in run 2), not 9 (in run 1).
+- 2026-12-03 00:14: run 4 ended with 1,010 of 1,026 done; run 5 (retries) ended 00:32 with 1,025. One slide never
+  downloaded or verified: **TCGA-OL-A6VQ** (excluded from all arms, listed in `results/fullcohort/encoders/slides_unavailable.csv`;
+  the other 37 patients listed there succeeded on a later try). All 1,025 passed the native-tile check (no exclusions).
+  7 patients have no pixel size in the slide header (TCGA-OL-A5RU, -A5RV, -A5RW, -A5RX, -A5RY, -A5RZ, -A5S0), so they
+  have no 20× tiles and are excluded from E2a/E2b only (as specified): E0/E1 n = 1,025, E2a/E2b n = 1,018.
+- GigaPath: `timm` 1.0.30 installed (torch 2.8.0 unchanged); model `hf_hub:prov-gigapath/prov-gigapath`, revision
+  **64f9e26c15019f2d4f6d9113c6822f88bb16b01b** (read from the Hugging Face cache; not pinned in code). Run 1: 2026-12-03
+  00:32 → 07:33 (native set complete, 1,025; stopped by the researcher with 20× at 252). Run 2: 2026-12-06 14:02 → 18:48
+  (20× complete, 1,018; resumed by skipping finished patients). All 3,061 embedding files checked: right shape, no
+  empty files, no NaN/inf. Logs: `data/logs/stage_q_gigapath.run1.log`, `.run2.log`.
+- `analyze` 2026-12-06 18:50 → 19:21 (`data/logs/stage_q_analyze.log`). Replica check passed (max |difference| vs the
+  cached full-cohort image risk, fold 1 = 1.8e-15). Results: `results/fullcohort/encoders/e_results.csv`; risks:
+  `e_oof_risks.csv`. 144 deaths in every arm.
+
+  | Arm | n | C random [95% CI] | C site-held-out [95% CI] | A1 HR per SD [95% CI], p | PFI HR [95% CI], p | ρ vs E0 |
+  |---|---|---|---|---|---|---|
+  | E0 Phikon, native (reference) | 1,025 | 0.616 [0.564, 0.673] | 0.604 [0.545, 0.661] | 1.32 [1.15, 1.53], 0.00025 | 1.21 [1.03, 1.41], 0.021 | 1.000 |
+  | **E1 GigaPath, native (PRIMARY)** | 1,025 | 0.570 [0.512, 0.629] | 0.521 [0.456, 0.581] | **1.21 [1.03, 1.42], 0.024** | 1.14 [0.96, 1.35], 0.127 | 0.458 |
+  | E2a Phikon, 20× | 1,018 | 0.597 [0.536, 0.656] | 0.577 [0.521, 0.631] | 1.31 [1.12, 1.52], 0.00095 | 1.20 [1.02, 1.42], 0.030 | 0.731 |
+  | E2b GigaPath, 20× | 1,018 | 0.626 [0.566, 0.684] | 0.573 [0.520, 0.632] | 1.32 [1.12, 1.55], 0.0011 | 1.15 [0.97, 1.36], 0.113 | 0.427 |
+
+  **Pre-registered rule applied:** E1's image HR > 1 with a 95% CI excluding 1 (1.21 [1.03, 1.42], p = 0.024 < 0.05),
+  so by the rule fixed in §16 the image signal is described as not dependent on a TCGA-pretrained encoder.
+  Things that must be reported next to it: E1 is weaker than E0 on every measure; E1's site-held-out C-index CI
+  includes 0.5; E1's PFI test is not significant; E1's risk correlates only moderately with E0's (ρ = 0.46). E2a/E2b
+  (resolution checks, same rule): both HR > 1 with CI excluding 1. E0 here (1,025 patients, folds over these
+  patients) differs from the main A1 result (1,033 patients: 1.41 [1.22, 1.64]) because the patient set and folds differ.

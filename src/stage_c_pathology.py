@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import hashlib
 import os
+import socket
 import sys
 import threading
 import time
@@ -139,7 +140,35 @@ def tile_features(path):
     return np.concatenate(feats).astype("float16"), np.array(kept, dtype=np.int32)
 
 
-TRIES = 8   # per slide; cheap now that each try resumes instead of restarting
+TRIES = 8           # tries IN A ROW that add no bytes before a slide is left for the next run
+MAX_TRIES = 200     # hard cap on all tries for one slide, so a run can never loop forever
+STALL_SECS = 30     # a connection that delivers less than STALL_MIN bytes in this window is dropped
+STALL_MIN = 1 << 20
+
+
+class _Stalled(Exception):
+    pass
+
+
+def _drop_if_stalled(resp, got, stop):
+    """Watchdog for one download connection.
+
+    GDC sometimes keeps a connection open but sends almost nothing: measured 2026-12-02, about
+    1 in 5 connections ran at 0-72 bytes/s while the others ran at 12-16 MB/s. requests' read
+    timeout never fires on a trickle, so a stuck connection could hold a worker for hours; this
+    is why the Amendment E run averaged ~0.27 MB/s per connection. The watchdog shuts the socket
+    instead, and the download loop resumes the slide on a fresh connection from the bytes it has.
+    """
+    last = 0
+    while not stop.wait(STALL_SECS):
+        if got[0] - last < STALL_MIN:
+            got[1] = True
+            try:
+                resp.raw._fp.fp.raw._sock.shutdown(socket.SHUT_RDWR)   # wakes the blocked read
+            except Exception:
+                resp.close()
+            return
+        last = got[0]
 
 
 def _verified(path, size, md5) -> bool:
@@ -162,11 +191,16 @@ def _download(r, tmp) -> bool:
     900 MB started over from zero (about half of all download time was being wasted). Now the
     partial file is kept and the next try asks GDC only for the missing bytes (HTTP Range request).
     The finished file must match GDC's exact byte size and MD5 checksum before it is used, so a
-    bad resume can never be featurized; on a mismatch it is deleted and fetched fresh.
+    bad resume can never be featurized; on a checksum mismatch it is deleted and fetched fresh.
+
+    Since 2026-12-02: a stalled connection is dropped after STALL_SECS (see _drop_if_stalled), and
+    a try only counts against TRIES when it added no bytes, so a slide that keeps making progress
+    through many dropped connections is no longer given up on.
     """
     url = f"https://api.gdc.cancer.gov/data/{r.file_id}"
     size, md5 = int(r.size or 0), getattr(r, "md5", None)
-    for attempt in range(TRIES):
+    misses = 0
+    for attempt in range(MAX_TRIES):
         have = os.path.getsize(tmp) if os.path.exists(tmp) else 0
         if size and have > size:                 # longer than the real file -> not a valid partial
             os.remove(tmp)
@@ -174,21 +208,41 @@ def _download(r, tmp) -> bool:
         try:
             if not size or have < size:
                 hdr = {"Range": f"bytes={have}-"} if have else {}
-                with requests.get(url, stream=True, timeout=(30, 300), headers=hdr) as resp:
+                with requests.get(url, stream=True, timeout=(30, 60), headers=hdr) as resp:
                     resp.raise_for_status()
                     mode = "ab" if resp.status_code == 206 else "wb"   # 206 = rest of file; 200 = whole file
-                    with open(tmp, mode) as fh:
-                        for ch in resp.iter_content(1 << 20):
-                            fh.write(ch)
+                    got, stop = [0, False], threading.Event()
+                    threading.Thread(target=_drop_if_stalled, args=(resp, got, stop), daemon=True).start()
+                    try:
+                        with open(tmp, mode) as fh:
+                            for ch in resp.iter_content(1 << 16):
+                                fh.write(ch)
+                                got[0] += len(ch)
+                    finally:
+                        stop.set()
+                    if got[1]:
+                        raise _Stalled(f"under {STALL_MIN >> 20} MB in {STALL_SECS}s")
+            now = os.path.getsize(tmp) if os.path.exists(tmp) else 0
+            if size and now < size:              # stream ended early: keep the partial and resume
+                raise IOError(f"connection ended at {now / 1e6:.0f} of {size / 1e6:.0f} MB")
             if _verified(tmp, size, md5):
                 return True
             print(f"  checksum mismatch {r.patient}: deleting and re-downloading", flush=True)
             os.remove(tmp)
+            misses += 1
         except Exception as e:
-            print(f"  download fail {r.patient} (try {attempt + 1}/{TRIES}, had {have / 1e6:.0f} MB): "
+            now = os.path.getsize(tmp) if os.path.exists(tmp) else 0
+            if now > have:                       # made progress -> resume straight away, not a "miss"
+                misses = 0
+                time.sleep(2)
+                continue
+            misses += 1
+            print(f"  download fail {r.patient} (no progress {misses}/{TRIES}, have {now / 1e6:.0f} MB): "
                   f"{repr(e)[:60]}", flush=True)
+            if misses >= TRIES:
+                return False
             _wait_for_gdc()                          # outage -> pause here instead of skipping patients
-            time.sleep(30 * min(attempt + 1, 4))     # back off before retrying
+            time.sleep(30 * min(misses, 4))          # back off before retrying
     return False
 
 

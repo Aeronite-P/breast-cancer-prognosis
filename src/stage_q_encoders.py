@@ -46,7 +46,7 @@ DONE = os.path.join(D, "stage_q_tiles", "done")             # one empty file per
 TMP = os.path.join(D, "stage_q_tmp")                         # partial slides survive restarts (resume)
 OUT = os.path.join(config.RESULTS_DIR, "fullcohort", "encoders")
 TARGET_MPP = 0.5
-WORKERS = 12                                                # GDC gives ~0.27 MB/s per connection
+WORKERS = 8                                                 # 8 x ~12 MB/s fills a ~290 Mbps line (measured 2026-12-02)
 _wlock = threading.Lock()
 
 

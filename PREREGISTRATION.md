@@ -126,6 +126,8 @@ _(Record any change from this plan, with date and reason.)_
   244 used the same code). Documentation is corrected; scan magnification is checked as Amendment D5._
 - _2026-10-25 — Amendment E (§16: non-TCGA foundation model and true-20× tiles) written before any of
   its analyses was run._
+- _2026-12-06 — Amendment E results recorded (Lab Notebook Entry 18). Amendment F (§17: seed robustness of E1;
+  exploratory two-encoder average) written after seeing Amendment E's results and before any F analysis was run._
 
 ## 12. Amendment A — follow-up analyses (2026-10-02, written BEFORE running them)
 **Why:** after Entry 13, the risk is fishing for a positive result. These analyses, and only these,
@@ -326,3 +328,32 @@ correlation of each arm's risk with E0's.
 as not dependent on a TCGA-pretrained encoder. If not, the paper states prominently that the Phikon result may
 depend on its exposure to these slides (or on the encoder). E2a/E2b are reported as resolution checks, same rule.
 **No other encoders, settings or tile rules will be tried in response to these results.**
+
+## 17. Amendment F — is the E1 result stable across random seeds? (2026-12-06, written BEFORE running)
+**Why:** Amendment E's primary test passed narrowly (E1, GigaPath on native tiles: A1 HR 1.21 per SD
+[1.03, 1.42], p = 0.024; Lab Notebook Entry 18). The health check found that the image model's C-index moves
+noticeably with the random seed (seed 42 vs 1 / 7 / 123 / 2024: 0.641 vs 0.598–0.658). E1 was run at seed 42
+only, so whether its pass is typical or a favourable draw is unknown. This amendment is written after seeing
+Amendment E's results; it does not change E1, which stays the primary result of Amendment E whatever F shows.
+Code: `src/stage_r_seeds.py`. Every result is reported whatever its direction.
+
+**Patients, features and model:** exactly Amendment E's E0 and E1 (the same 1,025 patients sorted by ID, the
+same saved embeddings, attention-MIL with every setting unchanged).
+
+**F1 — seed robustness (confirmatory for this amendment).** 10 seeds, fixed now: the project's existing 5
+(42, 1, 7, 123, 2024) plus 2, 3, 4, 5, 6. As in the existing seed check (`make_figures.py`), a seed sets both the
+KFold(5, shuffle) split and the model's initial weights. For each seed and for both E1 and E0: out-of-fold C-index,
+and the A1 likelihood-ratio test of the image risk beyond age + stage + T + N (corrected coding), HR per SD with
+95% CI. **Check:** seed 42 must reproduce the saved Amendment E risks (max |difference| < 1e-4) before anything
+else is trusted. **Reported:** every seed's numbers; for E1 and E0, the median HR, its range, and the number of
+seeds whose 95% CI excludes 1.
+**Interpretation rule (fixed now):** E1 is described as **seed-robust** if its median HR across the 10 seeds is > 1
+**and** its 95% CI excludes 1 in at least 8 of the 10 seeds. Otherwise the paper states that E1's pass depends on
+the training seed. E0's seed results are reported alongside for comparison (no rule).
+
+**F2 — two-encoder average (exploratory, no decision rule).** Image risk = mean of the z-scored E0 and E1 seed-42
+risks (random split and site-held-out split, from the saved Amendment E risks). Reported: C-index with bootstrap
+CI for both splits and the A1 test. Labelled exploratory: it was chosen after seeing Amendment E's results.
+
+**No other encoders, settings, seeds or tile rules will be tried in response to these results.**
+

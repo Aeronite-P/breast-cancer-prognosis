@@ -11,7 +11,7 @@
 > A reproducible study of breast-cancer survival that combines tumor **gene expression**, **whole-slide histopathology**, and **clinical staging**, on **every eligible TCGA-BRCA patient (n = 1,033, 146 deaths, 39 hospitals)**, with pre-registered analyses, leakage controls, unseen-hospital validation, and honest reporting of what did and did not hold up.
 >
 > **Researcher:** Shiv Prahalathan · 2026
-> **Status:** core analysis and pre-registered follow-ups A–D complete · Amendment E (a foundation model not trained on TCGA) in progress · manuscript in preparation
+> **Status:** core analysis and pre-registered follow-ups A–F complete · manuscript in preparation
 
 ---
 
@@ -60,8 +60,9 @@ Pretrained models: **Phikon** (Owkin; tile features) and, for Amendment E, **Pro
 - **Fusion:** late fusion of z-scored risks — equal weights, and weights learned with **nested cross-validation**.
 - **Validation:** 5-fold out-of-fold predictions · leave-one-hospital-out · METABRIC → TCGA (genes) · models trained on the original 244 tested on the 789 new patients.
 - **Statistics:** bootstrap 95% CIs; paired-bootstrap ΔC; Cox likelihood-ratio tests; time-dependent AUC; Kaplan-Meier + log-rank; calibration and Brier at 3 and 5 years; decision curves; Holm correction for subgroups.
+- **Encoder and resolution check (Amendment E):** slides re-downloaded and re-tiled for 1,025 patients; tiles embedded with **Prov-GigaPath** (1,536 numbers per tile; pretrained on Providence Health slides, not TCGA) and at a true 0.5 µm/px (20×) as well as the original resolution; the image model re-trained with every setting unchanged.
 - **Shortcut checks:** slide-size confound; tissue composition from k-means clustering of all 206,488 tiles; cluster examples verified against the saved features; fat sub-cluster test.
-- All settings: [Table S1](results/supplement/table_s1_settings.md). Every script: [`docs/SCRIPTS.md`](docs/SCRIPTS.md). Every step, dated: [`LAB_NOTEBOOK.md`](LAB_NOTEBOOK.md) (Entries 1–17).
+- All settings: [Table S1](results/supplement/table_s1_settings.md). Every script: [`docs/SCRIPTS.md`](docs/SCRIPTS.md). Every step, dated: [`LAB_NOTEBOOK.md`](LAB_NOTEBOOK.md) (Entries 1–19).
 
 ## 📈 Results — full cohort (n = 1,033, 146 deaths, 39 hospitals)
 
@@ -97,6 +98,27 @@ Pretrained models: **Phikon** (Owkin; tile features) and, for Amendment E, **Pro
 
 All sensitivity analyses: [Table S2](results/supplement/table_s2_sensitivity.md).
 
+**Does the image signal depend on Phikon having seen these slides, or on tile resolution? (Amendment E)**
+Same image model, same patients, only the encoder or tile resolution changed (144 deaths; HR per 1 SD of image risk beyond age + stage + T + N). Pre-registered rule: E1's HR > 1 with a 95% CI excluding 1.
+
+| Arm | n | C-index, random 5-fold | C-index, unseen hospitals | HR [95% CI] | p |
+|---|---|---|---|---|---|
+| E0 Phikon, original tiles (reference) | 1,025 | 0.616 [0.56–0.67] | 0.604 [0.55–0.66] | 1.32 [1.15, 1.53] | 0.0003 |
+| **E1 Prov-GigaPath, original tiles (primary)** | 1,025 | 0.570 [0.51–0.63] | 0.521 [0.46–0.58] | **1.21 [1.03, 1.42]** | **0.024** |
+| E2a Phikon, true-20× tiles | 1,018 | 0.597 [0.54–0.66] | 0.577 [0.52–0.63] | 1.31 [1.12, 1.52] | 0.001 |
+| E2b Prov-GigaPath, true-20× tiles | 1,018 | 0.626 [0.57–0.68] | 0.573 [0.52–0.63] | 1.32 [1.12, 1.55] | 0.001 |
+
+E1 meets the pre-registered rule. It is weaker than E0 on every measure, its unseen-hospital C-index interval includes 0.5, its progression-free-interval test is not significant (HR 1.14 [0.96, 1.35], p = 0.13), and its risk correlates moderately with E0's (Spearman 0.46). E0 here differs from the main 1.41 because the patients (1,025 vs 1,033) and folds differ. Details: Lab Notebook Entry 18.
+
+**Is that result stable across random seeds? (Amendment F)** E0 and E1 re-trained at 10 seeds (a seed sets the 5-fold split and the model's starting weights); seed 42 reproduced Amendment E exactly. Pre-registered rule: median HR > 1 and the 95% CI excludes 1 in at least 8 of 10 seeds.
+
+| Arm | Median HR [range over 10 seeds] | Seeds with CI excluding 1 | Mean C-index (SD) |
+|---|---|---|---|
+| **E1 Prov-GigaPath** | **1.23 [1.05 to 1.35]** | **8 / 10** | 0.588 (0.024) |
+| E0 Phikon | 1.36 [1.18 to 1.59] | 10 / 10 | 0.618 (0.035) |
+
+E1 meets the rule exactly at its threshold (seeds 1 and 2 do not exclude 1). Seed 42's HR (1.21) is close to E1's median, so Amendment E's result was a typical draw. An exploratory average of the two encoders' risks (F2) did not add anything: HR 1.36 on the random split, and 1.04 [0.87, 1.25] (p = 0.69) on unseen hospitals. Details: Lab Notebook Entry 19.
+
 | Calibration (3 and 5 years) | Decision curves |
 |---|---|
 | ![Calibration](results/figures/fullcohort/fig7_calibration.png) | ![Decision curves](results/figures/fullcohort/fig9_decision_curves.png) |
@@ -119,8 +141,8 @@ The original 244 patients were a size-matched case/control sample with 50% death
 - **146 deaths, 32-month median follow-up.** Small gains over staging cannot be confirmed. The main endpoint is death from any cause (TCGA's clinical-data guide advises caution with it for breast cancer); progression and cancer-specific death were checked as well.
 - **Not confirmed in fresh patients.** Methods were chosen on the original 244 (123 of the 146 deaths); in the other 789 (23 deaths) the image HR is 1.33 [0.86, 2.05] — same direction, not significant.
 - **Clinical baseline lacks grade and ER/PR/HER2** (not in this dataset); PAM50 subtype was tested as a stand-in.
-- **Phikon was pretrained on TCGA images** (without outcomes) — almost certainly including at least 1,031 of these 1,033 patients' slides. No label leakage, but a familiarity advantage cannot be ruled out without a foundation model trained elsewhere.
-- **Tile resolution:** tiles were cut at full scan resolution (~0.25 µm/px for 40× scans), not the ~20× Phikon was trained on; adjusting for scan magnification does not change the result.
+- **Phikon was pretrained on TCGA images** (without outcomes) — almost certainly including at least 1,031 of these 1,033 patients' slides. With Prov-GigaPath (not trained on TCGA) the image risk still adds information beyond staging (HR 1.21 [1.03, 1.42]), but the signal is weaker and does not hold on unseen hospitals (Amendment E).
+- **Tile resolution:** tiles were cut at full scan resolution (~0.25 µm/px for 40× scans), not the ~20× Phikon was trained on; adjusting for scan magnification does not change the result, and re-tiling at a true 0.5 µm/px gives HR 1.31 (Phikon) and 1.32 (Prov-GigaPath) (Amendment E).
 - **Image shortcuts:** composition, slide size, non-tissue and hospital-style checks pass, but tile-cluster labels are a non-expert read pending pathologist review. The tissue filter admits a small share (0.9%) of non-tissue tiles (dark background, red ink), and fat could not be isolated as its own tile group, so a fat-specific effect inside stroma-rich tissue is not ruled out.
 - **Subgroups are exploratory**; decision curves are descriptive.
 - For 7 original-cohort patients with 2 diagnostic slides, the exact slide used cannot be recovered (listed in the manifest).
@@ -150,7 +172,8 @@ This project was carried out with extensive help from an AI assistant (Claude, A
 │   ├── stage_n_tissue.py                               # Amendment B: tissue composition
 │   ├── stage_o_followups.py                            # Amendment C: fat, robustness, gene SHAP
 │   ├── stage_p_healthcheck.py                          # pre-writing audit: H4, stage fix, Amendment D, scan magnification
-│   ├── stage_q_encoders.py                             # Amendment E: non-TCGA foundation model, true-20× tiles (in progress)
+│   ├── stage_q_encoders.py                             # Amendment E: non-TCGA foundation model, true-20× tiles
+│   ├── stage_r_seeds.py                                # Amendment F: seed robustness of Amendment E's primary result
 │   ├── make_paper_figures.py · make_manifest.py        # Fig 1, supplement, reproducibility package
 │   └── watch_download.py                               # live progress screen for the slide download
 ├── notebooks/                 # Colab notebooks (BreakHis classifier, slide pipeline)
@@ -176,7 +199,10 @@ python src/stage_p_healthcheck.py h4       # health check: H4 on the full cohort
 python src/stage_p_healthcheck.py scan-magnification   # scanner magnification from slide headers (GDC)
 python src/stage_p_healthcheck.py amendment-d          # Amendment D
 python src/make_paper_figures.py           # Figure 1 + supplement
-python src/stage_q_encoders.py tiles       # Amendment E (in progress): re-download slides, cache tiles (~1 TB, resumable)
+python src/stage_q_encoders.py tiles       # Amendment E: re-download slides, cache tiles (~1 TB downloaded, resumable)
+python src/stage_q_encoders.py gigapath    # Amendment E: Prov-GigaPath embeddings (needs a Hugging Face login + the model's terms; ~11 h on Apple M-series)
+python src/stage_q_encoders.py analyze     # Amendment E: E0–E2b (~30 min)
+python src/stage_r_seeds.py                # Amendment F: E1 and E0 over 10 seeds (~75 min)
 
 shasum -a 256 -c reproducibility/results_checksums.sha256   # every result file should say OK
 ```
@@ -188,13 +214,14 @@ shasum -a 256 -c reproducibility/results_checksums.sha256   # every result file 
 - [x] Full 1,033-patient cohort · calibration · decision curves
 - [x] Pre-registered follow-ups: beyond staging (A), tissue composition (B), fat / robustness / genes (C)
 - [x] Pre-writing audit: stage-coding fix, original primary hypothesis tested, endpoint / fresh-patient / subtype / magnification checks (D)
-- [ ] Amendment E: foundation model not trained on TCGA, and true-20× tiles
+- [x] Amendment E: foundation model not trained on TCGA, and true-20× tiles
+- [x] Amendment F: is Amendment E's primary result stable across random seeds?
 - [ ] Pathologist review of attention heatmaps and tissue clusters
 - [ ] Manuscript
 
 ## 📚 Citation & Data
 
-Please cite the source studies — METABRIC (Curtis et al. 2012; Pereira et al. 2016), TCGA-BRCA, BreakHis (Spanhol et al. 2016) — along with cBioPortal (Cerami et al. 2012; Gao et al. 2013), Phikon (Filiot et al. 2023), attention-based MIL (Ilse et al. 2018), and the TCGA Pan-Cancer Clinical Data Resource for the progression and disease-specific endpoints (Liu et al. 2018). See [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
+Please cite the source studies — METABRIC (Curtis et al. 2012; Pereira et al. 2016), TCGA-BRCA, BreakHis (Spanhol et al. 2016) — along with cBioPortal (Cerami et al. 2012; Gao et al. 2013), Phikon (Filiot et al. 2023), Prov-GigaPath (Xu et al. 2024), attention-based MIL (Ilse et al. 2018), and the TCGA Pan-Cancer Clinical Data Resource for the progression and disease-specific endpoints (Liu et al. 2018). See [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
 
 ## 📄 License
 

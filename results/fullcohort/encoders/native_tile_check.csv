@@ -1,0 +1,1026 @@
+patient,group,n_tiles,n_saved,min_cosine,mean_cosine,pass
+TCGA-3C-AALI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-3C-AALJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A62V,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5RU,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-5L-AAT0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SD,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-4H-AAAK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04Q,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-3C-AALK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04N,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04P,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SQ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-5T-A9QA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A1-A0SP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CP,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04X,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CQ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CO,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CM,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04V,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A04W,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CS,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0D3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0D4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0D0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CV,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CR,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EP,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0CZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0ER,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EW,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0ST,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0ET,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0ES,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0SW,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0T3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0T1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A1G1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A1FW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A1FZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A1G6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A1FX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A1G4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A1FV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YT,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A1G0,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3XS,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3KD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3KC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A25E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A25C,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A25A,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A259,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A25B,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A25D,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A25F,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3XV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3XT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3XW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3XX,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A4S1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3XU,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A4RX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3XY,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A0CD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A0CH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A0CJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3Y0,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A0D9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A4S0,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A4RY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A0DA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A13G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A0DC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A0CE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A4S2,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A3XZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A4RW,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A13D,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A0DB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A26J,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A26I,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A13H,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A26H,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A4S3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A13F,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A26F,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A3IZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A3J0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A26G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A3IY,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A3J1,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A4SF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A26E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A4SA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A4SB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A4SD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A4SC,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A4SE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A5ZW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A5ZX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A3RF,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A425,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A2KD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A426,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A6VX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A56D,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A6VV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A6VY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A6VW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A7-A5ZV,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06Q,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06U,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07B,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A075,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06P,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06X,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07C,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07J,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07F,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07L,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07G,original (size-matched n = 244),88,88,0.9999999999999998,1.0,True
+TCGA-A8-A07O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07P,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0SX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0T4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0SV,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0SU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0EY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0T0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0T7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0T6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YG,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0T2,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A06Z,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YI,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0T5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0SY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07S,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A076,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07I,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07Z,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A085,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A082,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A2-A0YD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07W,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A079,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08A,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08B,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A07U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08C,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08T,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08X,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A086,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A091,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A093,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08I,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A095,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08J,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08L,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A092,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08P,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A08Z,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A097,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09A,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A099,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09C,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09I,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09B,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09D,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09Q,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09V,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09N,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A0AB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A23C,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A23G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A0A9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09M,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A23E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A23H,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09W,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A0A4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A0AD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2BK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A0A2,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2FB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2FG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2FO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2FK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2FE,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A0A7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A0A1,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2FM,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2BM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-A8-A09X,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3BB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3OD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3QQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3W5,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2FF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2B8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3W6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3EH,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A4ZE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2QI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3W7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2QH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3QP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A2QJ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A5XS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A5EH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3TN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A6IV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A6IW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A5XU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A62Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A6NO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A8OR,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A7VB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A6IX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3HN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A62X,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3YJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A8OS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A7VC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A8OP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3YI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A041,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A046,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A03Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A8OQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0AM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0AS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0AR,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0AL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FJ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0AT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0AJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AC-A3TM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0AK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FK,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0G0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FF,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0FV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0XW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0XO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0XL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0XS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0XN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0XP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0XT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AN-A0XU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03P,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0J2,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03L,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03O,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03M,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03V,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03U,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A03N,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0J3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0J4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0J7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0J8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0J5,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0J9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0J6,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A124,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A125,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A126,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A128,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A12E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A1KP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A12G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A12B,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A1KQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A1KO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A0JM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A12A,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A129,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A1KS,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A1KT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AQ-A04L,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AQ-A04H,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A12D,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A12H,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A1KR,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AQ-A0Y5,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AQ-A54N,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AO-A12F,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AQ-A04J,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AQ-A54O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TZ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TY,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TR,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AQ-A7U7,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0U0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TU,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0U1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0U2,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AR,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AH,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0U4,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0U3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24L,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24H,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A1AS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24M,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24X,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24S,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24N,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24Z,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24K,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24R,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24V,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24W,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A255,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24P,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A2LE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A251,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A256,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A24Q,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A254,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A250,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A2LK,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A252,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A2LJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A2LO,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A2LH,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A5QN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A2LQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A5QM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A2LN,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0I2,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A2LM,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A5QP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0I5,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IB,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IJ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A5QQ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IC,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0I1,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IK,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0I8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0I6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0I9,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IE,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IG,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IH,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IP,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RM,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RQ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RH,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0IQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RS,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RP,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0WS,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0WT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0WW,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0WX,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0WZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0WV,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0RV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0X5,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0WY,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0X4,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0X7,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0X0,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A1KC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A1KI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A1KF,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0AV,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0AU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0B0,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0AY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A1KN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0AW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0AZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A0X1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-B6-A2IU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0B1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0B8,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0B7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0B3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0B5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0B4,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0B9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BP,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BR,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BF,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0BW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0C0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0C1,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0C3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DE,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0C7,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-AR-A0TS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DG,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DK,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DV,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0E7,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0DZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0E0,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0E6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0E9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0E2,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0EA,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0E1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0EI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0H3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0GY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0H0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0GZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0EE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0EB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0H5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0H6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0H9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0H7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HW,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HX,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0W4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0RX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0W7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0W3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0HY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0WA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A0W5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18F,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18I,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18H,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18J,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18M,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18N,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18L,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18Q,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18S,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18V,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18U,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1ES,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1EN,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1EO,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1ET,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1F0,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1EV,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1EU,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1F2,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1EW,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1EY,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1EX,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A18P,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1F6,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1F5,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FE,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FC,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FB,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FH,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FG,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1F8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FM,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FU,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FN,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FJ,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FL,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A202,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A204,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A1FR,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A203,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A208,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A28O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A42V,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A42T,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A209,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A28Q,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A42U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A2L8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12M,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A5J0,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12L,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12P,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12N,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A5IZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-BH-A201,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12Q,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12X,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12V,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12Z,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A130,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12W,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A12Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A132,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A131,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A134,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A137,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A135,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HI,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A138,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HK,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HN,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A26V,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A26X,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A1HO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A26Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A273,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A26Z,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A275,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A278,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A3M8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A27B,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A26W,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A274,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A27A,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A8HP,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A8HR,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A140,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A8HQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A13Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A141,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-C8-A3M7,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A13Z,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A145,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A143,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1J9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A147,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1J8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A142,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1X7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1X6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1X8,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1X5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1X9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1JP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XM,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XK,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XU,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XR,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1Y0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1XW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1Y2,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27I,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1Y1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27L,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27H,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27F,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27M,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27P,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A3Z6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A1Y3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27W,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27V,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A3Z5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A4Z1,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A105,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27K,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A73U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A108,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A107,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A10A,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A109,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A10C,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14N,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14P,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A27R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-D8-A73X,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A10F,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14V,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14Q,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A154,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14X,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A155,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A150,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A156,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A153,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14Z,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A159,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15C,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15A,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15F,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A152,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15D,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15I,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15M,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15L,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15K,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15H,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15P,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1B1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1B0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15R,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1B4,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15T,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1B5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1AZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1B6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15J,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A15S,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1BC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1BD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IJ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1II,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1L7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1L6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IG,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1L8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LE,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LK,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A3DX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1L9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A570,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A574,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A56Z,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A573,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A2P5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1N3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1N5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1N4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A2P6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A576,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1NC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1ND,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1NE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1NG,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1N8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1NI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1NF,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1NH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1QZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1R3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A9RU,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1R5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1R4,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1R6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1NA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1N9,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RB,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1R2,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1R7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1R0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1N6,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A226,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A227,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A228,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A1RH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A22E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A22G,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A22A,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A22H,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A22B,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A247,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A229,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A244,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A248,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A24A,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A245,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A22D,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A243,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A249,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A2JT,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A295,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A54X,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A3Q9,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A3X8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A3HO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A5FK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A2JS,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A54Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A5UO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A5FL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1IZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A6HE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1IY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1J3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1J2,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A5UP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1IX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1J5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1J6,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1OW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1J1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1OV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1IW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1P0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1P4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1OZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1OX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1P5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1PA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1PB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1PC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1P1,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1PF,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1P6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1PE,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1P7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1P3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A2FR,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1P8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A2FS,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1PG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A2FW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1PD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A3U0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A424,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A6SA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A6S9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A6SB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A6SC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GI-A2C9,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A3E8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2D9,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DB,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A2FV,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DC,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GI-A2C8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1PH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DF,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DI,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DA,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DK,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DM,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A3NY,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A3NW,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A2DO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A6SD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A3XN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-JL-A3YW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-HN-A2OB,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A4E0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A3XL,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-JL-A3YX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-HN-A2NL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LD-A74U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LD-A66U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LD-A7W5,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A440,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LD-A9QF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A441,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A50Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A5YM,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A442,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A6FP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A5YN,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-GM-A3XG,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A6FQ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A73Z,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A5YP,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A5YL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LD-A7W6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A73Y,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A6FR,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A5YO,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A740,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-MS-A51U,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A7SZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OK-A5Q2,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A9Q3,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5D7,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LQ-A4E4,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5RV,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5RW,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5D6,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A7T0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5S0,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-LL-A8F5,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5RX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5RY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5D8,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5DA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A5RZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A66L,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A66I,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A6VO,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A66J,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A66O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A66H,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A97C,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-PE-A5DE,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A66P,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-PL-A8LZ,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-S3-A6ZF,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-PL-A8LX,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-PE-A5DD,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-PL-A8LY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-S3-AA11,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-S3-AA14,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-S3-A6ZG,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-S3-AA17,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-S3-AA0Z,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-W8-A86G,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-S3-AA12,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-WT-AB44,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-WT-AB41,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-XX-A899,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-S3-AA10,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-XX-A89A,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-Z7-A8R5,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-S3-AA15,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-Z7-A8R6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-UL-AAZ6,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1LA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A158,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14S,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A10E,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E9-A3QA,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14W,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A1IL,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A14O,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-PE-A5DC,original (size-matched n = 244),200,200,0.9999999999999998,1.0,True
+TCGA-S3-A6ZH,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A66K,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-OL-A66N,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-E2-A10B,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-EW-A1OY,new (full-cohort run),200,200,0.9999999999999998,1.0,True
+TCGA-UU-A93S,new (full-cohort run),200,200,0.9999999999999998,1.0,True

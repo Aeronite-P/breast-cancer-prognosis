@@ -32,6 +32,14 @@ import stage_e_attmil as e          # noqa: E402
 
 FIG, SUPP = config.FIG_DIR, os.path.join(config.RESULTS_DIR, "supplement")
 FULL = os.path.join(config.RESULTS_DIR, "fullcohort")
+ENC_LABELS = {"E0 Phikon, native tiles (reference)": "Phikon re-run on the Amendment E patients (E0, reference)",
+              "E1 GigaPath, native tiles (PRIMARY)": "GigaPath encoder, not trained on TCGA (E1, Amendment E primary)",
+              "E2a Phikon, 20x tiles": "Phikon on true-20× tiles (E2a)",
+              "E2b GigaPath, 20x tiles": "GigaPath on true-20× tiles (E2b)"}
+FIG15_ENC = {"E0 Phikon, native tiles (reference)": "Phikon re-run on the same 1,025 (E0)",
+             "E1 GigaPath, native tiles (PRIMARY)": "GigaPath, not trained on TCGA, 1,025 (E1)",
+             "E2a Phikon, 20x tiles": "Phikon, true-20× tiles, 1,018 (E2a)",
+             "E2b GigaPath, 20x tiles": "GigaPath, true-20× tiles, 1,018 (E2b)"}
 PANEL = "#f4f3f0"
 plt.rcParams.update({"font.size": 10, "text.color": mf.TEXT, "figure.facecolor": mf.SURFACE})
 
@@ -264,6 +272,29 @@ def tableS2():
                  "  … same 789, progression-free interval (D2; 58 events)")]:
             r = pick(f, col, key)
             rows.append([lab, hr(r), f"p = {r.p_LRT:.2g}"])
+    enc = os.path.join(FULL, "encoders")
+    if os.path.exists(os.path.join(enc, "e_results.csv")):                             # Amendment E (§16)
+        er = pd.read_csv(os.path.join(enc, "e_results.csv")).set_index("arm")
+        for arm, lab in ENC_LABELS.items():
+            r = er.loc[arm]
+            rows.append([f"  … {lab} (n = {int(r.n):,}, {int(r.deaths)} deaths)",
+                         f"HR {r.A1_HR_per_SD:.2f} [{r.A1_HR_lo:.2f}, {r.A1_HR_hi:.2f}]", f"p = {r.A1_p:.2g}"])
+        rows.append(["Image C-index by encoder, random split (E0 / E1 / E2a / E2b)",
+                     " / ".join(f"{er.loc[a, 'C_random']:.3f}" for a in ENC_LABELS), ""])
+        rows.append(["Image C-index by encoder, unseen hospitals (E0 / E1 / E2a / E2b)",
+                     " / ".join(f"{er.loc[a, 'C_site']:.3f}" for a in ENC_LABELS), ""])
+    if os.path.exists(os.path.join(enc, "f_summary.csv")):                             # Amendment F (§17)
+        fs = pd.read_csv(os.path.join(enc, "f_summary.csv")).set_index("arm")
+        for arm, lab in (("E1", "GigaPath (E1)"), ("E0", "Phikon (E0)")):
+            r = fs.loc[arm]
+            rows.append([f"  … {lab} over 10 seeds (F1): median HR [range]",
+                         f"HR {r.HR_median:.2f} [{r.HR_min:.2f} to {r.HR_max:.2f}]",
+                         f"CI excludes 1 in {int(r.n_CI_excludes_1)}/10"])
+        fa = pd.read_csv(os.path.join(enc, "f_average.csv")).set_index("split")
+        for split, lab in (("random", "random split"), ("site", "unseen hospitals")):
+            r = fa.loc[split]
+            rows.append([f"  … average of Phikon and GigaPath risks, {lab} (F2, exploratory; C {r.C:.3f})",
+                         f"HR {r.HR_per_SD:.2f} [{r.HR_lo:.2f}, {r.HR_hi:.2f}]", f"p = {r.p_LRT:.2g}"])
     m = R("metrics_final.csv").set_index(["model", "split"])
     rows.append(["Image C-index, random split / unseen hospitals", f"{m.loc[('Images (attention-MIL)', 'random 5-fold'), 'c_index']:.3f} / "
                  f"{m.loc[('Images (attention-MIL)', 'site-held-out'), 'c_index']:.3f}", ""])
@@ -300,6 +331,7 @@ def fig_beyond_staging():
     pick = lambda df, col, key: df.set_index(col).loc[key]
     a1, b3 = R("added_value", "a1_lrt.csv"), R("tissue", "b3_primary_tests.csv")
     hc = lambda f: R("healthcheck", f)
+    er = R("encoders", "e_results.csv").set_index("arm")
     row = lambda r, hr="HR_per_SD": (float(r[hr]), float(r.HR_lo), float(r.HR_hi), float(r.p_LRT))
     groups = [
         ("Pre-registered primary test", [
@@ -314,6 +346,9 @@ def fig_beyond_staging():
             ("Image model on 100 tiles per patient", row(R("followups", "c2a_fewer_tiles.csv").iloc[1])),
             ("Non-tissue tiles removed", row(R("followups", "c1_filtered_result.csv").iloc[0])),
             ("Blank-slide patient removed", row(R("followups", "c2c_without_flagged.csv").iloc[0]))]),
+        ("Encoder and tile checks (Amendment E)", [
+            (lab, (float(er.loc[arm, "A1_HR_per_SD"]), float(er.loc[arm, "A1_HR_lo"]), float(er.loc[arm, "A1_HR_hi"]),
+                   float(er.loc[arm, "A1_p"]))) for arm, lab in FIG15_ENC.items()]),
         ("Other endpoints", [
             ("Progression-free interval", row(pick(hc("d1_other_endpoints.csv"), "endpoint", "progression-free interval [D1 PRIMARY]"))),
             ("Disease-specific survival", row(pick(hc("d1_other_endpoints.csv"), "endpoint", "disease-specific survival")))]),
@@ -355,7 +390,7 @@ def fig_beyond_staging():
     ax.text(1.02, -0.8, "HR [95% CI]          p", transform=ax.get_yaxis_transform(), fontsize=8.8, color=mf.TEXT2, va="center")
     fig.suptitle("The slide-image score predicts survival beyond staging in every check except fresh patients",
                  x=0.02, y=0.99, ha="left", fontsize=11.5, fontweight="bold", color=mf.TEXT)
-    fig.text(0.02, 0.944, "TCGA-BRCA, n = 1,033 (146 deaths). Every model includes age, AJCC stage, T and N; "
+    fig.text(0.02, 0.944, "TCGA-BRCA, n = 1,033 (146 deaths) unless stated. Every model includes age, AJCC stage, T and N; "
              "each row changes one thing. Lines = 95% confidence intervals.", fontsize=8.8, color=mf.TEXT2)
     fig.subplots_adjust(left=0.33, right=0.75, top=0.9, bottom=0.08)
     out = os.path.join(FIG, "fullcohort", "fig15_image_hr_across_checks.png")

@@ -9,5 +9,7 @@ torch 2.8.0
 transformers 4.57.6
 openslide-python 1.4.2
 openslide (C library) 4.0.1
+timm 1.0.30
 phikon model (huggingface owkin/phikon) revision 057cc0295895c2df3dd7681a89680da6015cbefe
+prov-gigapath tile encoder (huggingface prov-gigapath/prov-gigapath, Amendments E-F) revision 64f9e26c15019f2d4f6d9113c6822f88bb16b01b
 random seed 42

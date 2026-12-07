@@ -254,7 +254,18 @@ Phikon, deletes the slide. `gigapath` embeds both cached sets with Prov-GigaPath
 and its accepted terms). `analyze` re-trains the image model per arm and runs the A1 tests.
 **Produces:** `data/stage_q_tiles/`, `data/stage_q_feats/` (git-ignored), `results/fullcohort/encoders/`.
 **Run:** `nohup caffeinate -i python src/stage_q_encoders.py tiles > data/logs/stage_q_tiles.log 2>&1 &` (~4 days)
-· `python src/stage_q_encoders.py gigapath` (hours) · `python src/stage_q_encoders.py analyze` (~2–3 h)
+· `python src/stage_q_encoders.py gigapath` (~11 h on Apple M-series, resumable) · `python src/stage_q_encoders.py analyze` (~30 min)
+
+---
+
+## `src/stage_r_seeds.py`  (Amendment F: seed robustness of Amendment E's primary result)
+**What:** PREREGISTRATION.md §17. Re-runs E1 (Prov-GigaPath, native tiles) and E0 (Phikon, native tiles) at 10 seeds
+fixed in advance (a seed sets both the 5-fold split and the model's initial weights); seed 42 must reproduce the saved
+Amendment E risks first. For each seed: C-index and the A1 test. Applies the §17 rule (E1 median HR > 1 and CI excluding
+1 in ≥ 8 of 10 seeds). F2 (exploratory): average of the z-scored E0 and E1 risks.
+**Reads:** `data/stage_q_feats/`, `data/stage_c_tiles*/`, `results/fullcohort/encoders/e_oof_risks.csv`.
+**Produces:** `results/fullcohort/encoders/f_seed_risks.csv`, `f_seeds.csv`, `f_summary.csv`, `f_average.csv`.
+**Run:** `python src/stage_r_seeds.py` (~75 min; resumes from `f_seed_risks.csv`)
 
 ---
 
@@ -269,7 +280,7 @@ result files by name). Tables are saved as figures and as Markdown in `results/s
 
 ## `src/make_manifest.py`  (reproducibility package)
 **What:** Builds `reproducibility/`: exact package versions (`requirements-lock.txt`), environment and
-Phikon model revision (`environment.txt`), a per-patient manifest of the 1,033 patients with GDC slide
+Phikon and Prov-GigaPath model revisions (`environment.txt`), a per-patient manifest of the 1,033 patients with GDC slide
 file id / size / MD5 and SHA-256 checksums of every saved feature file (`cohort_manifest.csv`), SHA-256
 checksums of every results file (`results_checksums.sha256`), and a README explaining how to verify.
 Slide columns read the GDC listing cached by `stage_m_added_value.py`; they say "pending GDC" until then.

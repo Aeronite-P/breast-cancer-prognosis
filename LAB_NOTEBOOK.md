@@ -1005,3 +1005,51 @@ Genes do carry some information beyond images on random folds (LRT p = 0.006), n
   includes 0.5; E1's PFI test is not significant; E1's risk correlates only moderately with E0's (ρ = 0.46). E2a/E2b
   (resolution checks, same rule): both HR > 1 with CI excluding 1. E0 here (1,025 patients, folds over these
   patients) differs from the main A1 result (1,033 patients: 1.41 [1.22, 1.64]) because the patient set and folds differ.
+
+## Entry 19 — 2026-12-06 · Amendment F: is Amendment E's primary result stable across random seeds?
+
+Plan: PREREGISTRATION §17, committed and pushed (f639f40) before the run started. Code: `src/stage_r_seeds.py`.
+Run 2026-12-06 21:28 → 22:42 (`data/logs/stage_r_seeds.log`; no errors). 1,025 patients, 144 deaths, the same
+patients, embeddings and model settings as Amendment E. Seeds: 42, 1, 7, 123, 2024, 2, 3, 4, 5, 6.
+
+- **Check passed:** seed 42 reproduced the saved Amendment E risks for both arms (max |difference| = 1.8e-15 for E1
+  and for E0), so the re-run is the same model as Amendment E.
+- Results: `results/fullcohort/encoders/f_seeds.csv` (every seed), `f_summary.csv` (per arm + the rule),
+  `f_average.csv` (F2), `f_seed_risks.csv` (every seed's out-of-fold risks).
+
+**F1 — per seed** (C-index random 5-fold; A1 HR per SD of image risk beyond age + stage + T + N, 95% CI, p):
+
+| Seed | E1 GigaPath C | E1 HR [95% CI], p | E0 Phikon C | E0 HR [95% CI], p |
+|---|---|---|---|---|
+| 42 | 0.570 | 1.21 [1.03, 1.42], 0.024 | 0.616 | 1.33 [1.15, 1.53], 0.0003 |
+| 1 | 0.536 | 1.05 [0.88, 1.25], 0.57 | 0.586 | 1.18 [1.02, 1.38], 0.032 |
+| 7 | 0.620 | 1.29 [1.10, 1.52], 0.002 | 0.629 | 1.42 [1.22, 1.65], <0.0001 |
+| 123 | 0.594 | 1.24 [1.05, 1.45], 0.011 | 0.600 | 1.40 [1.21, 1.62], <0.0001 |
+| 2024 | 0.574 | 1.22 [1.02, 1.45], 0.028 | 0.591 | 1.22 [1.04, 1.43], 0.016 |
+| 2 | 0.585 | 1.10 [0.94, 1.30], 0.23 | 0.619 | 1.21 [1.03, 1.42], 0.023 |
+| 3 | 0.597 | 1.32 [1.12, 1.56], 0.001 | 0.656 | 1.48 [1.24, 1.75], <0.0001 |
+| 4 | 0.598 | 1.22 [1.01, 1.46], 0.040 | 0.628 | 1.42 [1.21, 1.68], <0.0001 |
+| 5 | 0.604 | 1.25 [1.06, 1.47], 0.007 | 0.571 | 1.18 [1.01, 1.38], 0.046 |
+| 6 | 0.609 | 1.35 [1.15, 1.59], 0.0004 | 0.688 | 1.59 [1.34, 1.90], <0.0001 |
+
+**Summary:**
+- E1: median HR 1.23 (range 1.05–1.35); 95% CI excludes 1 in **8 of 10** seeds (not seeds 1 and 2); median p 0.017;
+  C-index mean 0.588 (SD 0.024, range 0.536–0.620).
+- E0: median HR 1.36 (range 1.18–1.59); CI excludes 1 in 10 of 10; median p 0.0001; C-index mean 0.618 (SD 0.035,
+  range 0.571–0.688).
+
+**Pre-registered rule applied (§17):** median HR 1.23 > 1 and CI excludes 1 in 8 ≥ 8 of 10 seeds, so E1 is described
+as **seed-robust**. Must be reported with it: the rule is met exactly at its threshold (8 of 10, not more); two seeds'
+CIs include 1; two more seeds' lower limits are close to 1 (1.01 at seed 4, 1.02 at seed 2024); E1 is weaker than E0
+at every seed's median and on average C-index (0.588 vs 0.618). Seed 42's E1 result (HR 1.21) sits just below E1's
+median (1.23), so the Amendment E primary result is a typical draw, not a favourable one.
+
+**F2 — two-encoder average (exploratory, chosen after seeing Amendment E):** image risk = mean of z-scored E0 and E1
+seed-42 risks.
+- Random 5-fold: C 0.612 [0.556, 0.670]; A1 HR 1.36 [1.16, 1.60], p = 0.0003 (similar to E0 alone: 0.616, 1.32).
+- Unseen hospitals (site-held-out): C 0.574 [0.513, 0.632]; A1 HR 1.04 [0.87, 1.25], p = 0.69 (not significant;
+  weaker than E0 alone: 0.604).
+- So averaging the two encoders does not strengthen the signal, and on unseen hospitals it is weaker than Phikon
+  alone. Exploratory only; no decision follows from it.
+
+As fixed in §17, no other encoders, settings, seeds or tile rules will be tried in response to these results.

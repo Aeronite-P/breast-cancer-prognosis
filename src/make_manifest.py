@@ -37,6 +37,7 @@ GDC_LIST = os.path.join(config.RESULTS_DIR, "fullcohort", "gdc_dx_slides.csv")
 NEW_LIST = os.path.join(config.RESULTS_DIR, "fullcohort", "frozen_preds.csv")       # the 789 new patients
 COHORT = os.path.join(config.RESULTS_DIR, "fullcohort", "oof_risks_full.csv")       # the 1,033 analysed
 PHIKON_REF = os.path.expanduser("~/.cache/huggingface/hub/models--owkin--phikon/refs/main")
+GIGAPATH_REF = os.path.expanduser("~/.cache/huggingface/hub/models--prov-gigapath--prov-gigapath/refs/main")
 
 
 def sha256(path, block=1 << 20):
@@ -51,15 +52,18 @@ def environment():
     pip = subprocess.run([sys.executable, "-m", "pip", "freeze"], capture_output=True, text=True).stdout
     with open(os.path.join(OUT, "requirements-lock.txt"), "w") as f:
         f.write("# Exact package versions used for the n = 244 and n = 1,033 analyses (pip freeze)\n" + pip)
-    import numpy, sklearn, sksurv, lifelines, torch, transformers, openslide
+    import numpy, sklearn, sksurv, lifelines, torch, transformers, openslide, timm
     phikon = open(PHIKON_REF).read().strip() if os.path.exists(PHIKON_REF) else "unknown"
+    gigapath = open(GIGAPATH_REF).read().strip() if os.path.exists(GIGAPATH_REF) else "unknown"
     lines = [f"python {sys.version.split()[0]}",
              f"os {platform.platform()}", f"machine {platform.machine()}",
              f"numpy {numpy.__version__}", f"scikit-learn {sklearn.__version__}",
              f"scikit-survival {sksurv.__version__}", f"lifelines {lifelines.__version__}",
              f"torch {torch.__version__}", f"transformers {transformers.__version__}",
              f"openslide-python {openslide.__version__}", f"openslide (C library) {openslide.__library_version__}",
+             f"timm {timm.__version__}",
              f"phikon model (huggingface owkin/phikon) revision {phikon}",
+             f"prov-gigapath tile encoder (huggingface prov-gigapath/prov-gigapath, Amendments E-F) revision {gigapath}",
              f"random seed {config.RANDOM_SEED}"]
     with open(os.path.join(OUT, "environment.txt"), "w") as f:
         f.write("\n".join(lines) + "\n")
@@ -99,10 +103,8 @@ def cohort_manifest():
 
 
 def results_checksums():
-    running = os.path.join(config.RESULTS_DIR, "fullcohort", "encoders")    # Amendment E: still running, not frozen
     files = sorted(f for f in glob.glob(os.path.join(config.RESULTS_DIR, "**", "*"), recursive=True)   # glob skips hidden
-                   if os.path.isfile(f) and not os.path.basename(f).startswith(".")                        # files like .DS_Store
-                   and not f.startswith(running + os.sep))
+                   if os.path.isfile(f) and not os.path.basename(f).startswith("."))                       # files like .DS_Store
     with open(os.path.join(OUT, "results_checksums.sha256"), "w") as f:
         for path in files:
             f.write(f"{sha256(path)}  {os.path.relpath(path, ROOT)}\n")
@@ -116,7 +118,7 @@ Everything needed to check that the results in this repository are exactly the o
 | File | What it is |
 |---|---|
 | `requirements-lock.txt` | Exact version of every Python package used (`pip freeze`). Install with `pip install -r reproducibility/requirements-lock.txt`. |
-| `environment.txt` | Python, operating system, CPU type, key library versions, the Phikon model revision, the random seed. |
+| `environment.txt` | Python, operating system, CPU type, key library versions, the Phikon and Prov-GigaPath model revisions, the random seed. |
 | `cohort_manifest.csv` | The 1,033 patients analysed: group (original 244 or new 789), the GDC diagnostic-slide file used (id, size, GDC's MD5 checksum), and SHA-256 checksums of each saved feature file and tile-position file. |
 | `results_checksums.sha256` | SHA-256 checksum of every file in `results/`. |
 

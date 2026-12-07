@@ -15,6 +15,7 @@ shap>=0.44
 torch>=2.8
 torchvision>=0.23
 transformers>=4.57        # loads the Phikon pathology foundation model (owkin/phikon)
+timm>=1.0.30              # loads the Prov-GigaPath tile encoder (Amendments E and F)
 openslide-python>=1.4
 openslide-bin>=4.0        # bundles the OpenSlide C library (no separate install needed)
 pillow>=11.0

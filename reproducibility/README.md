@@ -5,7 +5,7 @@ Everything needed to check that the results in this repository are exactly the o
 | File | What it is |
 |---|---|
 | `requirements-lock.txt` | Exact version of every Python package used (`pip freeze`). Install with `pip install -r reproducibility/requirements-lock.txt`. |
-| `environment.txt` | Python, operating system, CPU type, key library versions, the Phikon model revision, the random seed. |
+| `environment.txt` | Python, operating system, CPU type, key library versions, the Phikon and Prov-GigaPath model revisions, the random seed. |
 | `cohort_manifest.csv` | The 1,033 patients analysed: group (original 244 or new 789), the GDC diagnostic-slide file used (id, size, GDC's MD5 checksum), and SHA-256 checksums of each saved feature file and tile-position file. |
 | `results_checksums.sha256` | SHA-256 checksum of every file in `results/`. |
 

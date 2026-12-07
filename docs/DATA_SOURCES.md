@@ -37,7 +37,8 @@ All data is public; no private or patient-identifiable data is used.
 ## 5. Pretrained models (weights downloaded from Hugging Face)
 - **Phikon** (`owkin/phikon`, revision `057cc0295895c2df3dd7681a89680da6015cbefe`) — tile features. Pretrained
   without labels on TCGA tissue tiles (Filiot et al., medRxiv 2023).
-- **Prov-GigaPath** (`prov-gigapath/prov-gigapath`) — Amendment E only; pretrained on Providence Health slides,
+- **Prov-GigaPath** (`prov-gigapath/prov-gigapath`, tile encoder, revision `64f9e26c15019f2d4f6d9113c6822f88bb16b01b`,
+  loaded with `timm` 1.0.30) — Amendments E and F only; pretrained on Providence Health slides,
   not TCGA (Xu et al., *Nature* 2024). Gated: needs a Hugging Face account and accepted terms.
 - Early stages only: ImageNet-pretrained ResNet / EfficientNet (torchvision / Keras).
 
